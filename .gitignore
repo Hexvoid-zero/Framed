@@ -1,0 +1,34 @@
+# Android and Gradle
+.gradle/
+.kotlin/
+.idea/
+**/build/
+**/.cxx/
+**/.externalNativeBuild/
+local.properties
+*.iml
+*.apk
+*.aab
+*.apks
+*.keystore
+*.jks
+*.p12
+*.pem
+.env
+.env.*
+secrets.properties
+key.properties
+google-services.json
+
+# Local production materials and phone captures
+.promo/
+branding/*
+!branding/Daybreak/
+branding/Daybreak/*
+!branding/Daybreak/symbol.svg
+!branding/Daybreak/horizontal.svg
+!branding/Daybreak/horizontal-gold.svg
+!branding/Daybreak/yellow.svg
+.DS_Store
+Thumbs.db
+
