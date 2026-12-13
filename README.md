@@ -15,6 +15,11 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Hexvoid-zero/Framed/releases/latest/download/Framed.apk"><img src="docs/download.svg" width="236" height="52" alt="Download the latest signed Framed APK"></a><br>
+  <sub>Android 8.0+ &nbsp;·&nbsp; <a href="#install">Install guide</a> &nbsp;·&nbsp; <a href="https://github.com/Hexvoid-zero/Framed/releases/latest">Release notes and checksum</a></sub>
+</p>
+
+<p align="center">
   <a href="#camera-modes">Camera modes</a> &nbsp;·&nbsp;
   <a href="#film-lab">Film Lab</a> &nbsp;·&nbsp;
   <a href="#build-and-run">Build and run</a> &nbsp;·&nbsp;
@@ -32,6 +37,14 @@
   <a href="https://raw.githubusercontent.com/Hexvoid-zero/Framed/main/docs/Framed.mp4"><strong>▶ Full showcase with sound</strong></a>
   &nbsp; <sub>24 seconds &nbsp;·&nbsp; 1080p &nbsp;·&nbsp; MP4 &nbsp;·&nbsp; 15 MB</sub>
 </p>
+
+## Install
+
+1. [Download Framed.apk](https://github.com/Hexvoid-zero/Framed/releases/latest/download/Framed.apk) on your Android phone.
+2. Open the file. If Android asks, allow your browser or file manager to install apps from this source, then tap **Install**. You can turn that permission off afterward.
+3. Open **Framed** and grant camera access. No account or API key is required.
+
+> **Switching from a debug build?** Android cannot update an app signed with a different key. Export any photos and edits you want to keep before uninstalling the debug build. Uninstalling clears private app data.
 
 ## Camera modes
 
